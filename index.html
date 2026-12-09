@@ -175,14 +175,16 @@ table.board{width:100%;border-collapse:collapse;font-size:14px;background:var(--
 #wbar button.nope{animation:nope .3s}
 #wgo{position:fixed;left:0;right:0;margin:0 auto;width:max-content;top:calc(64% + 46px);z-index:6;display:none;border:1.5px solid rgba(92,255,176,.6);border-radius:22px;padding:9px 18px;font:800 13px system-ui;color:#e8fff4;background:rgba(10,12,28,.85);white-space:nowrap;cursor:pointer;animation:rise .3s var(--ease) both}
 #wgo b{color:#5cffb0}#wgo span{color:#7fd1ff;font-weight:900;margin-left:4px}#wgo:active{transform:scale(.95)}
-#abil{position:fixed;right:calc(max(18px,env(safe-area-inset-right)) + 11px);bottom:calc(max(26px,env(safe-area-inset-bottom)) + 90px);z-index:4;display:none;flex-direction:column;gap:9px}
-#abil button{position:relative;width:56px;height:56px;border-radius:50%;border:2px solid var(--ac);background:rgba(12,15,32,.85);cursor:pointer;padding:0;touch-action:none;box-shadow:0 0 14px color-mix(in srgb,var(--ac) 35%,transparent)}
-#abil span{font-size:24px;line-height:52px}#abil i{position:absolute;right:-4px;top:-4px;min-width:20px;height:20px;border-radius:10px;background:var(--ac);color:#0a0c1c;font:900 11px/20px system-ui;font-style:normal}
-#abil button:disabled{opacity:.35;box-shadow:none}#abil button:active{transform:scale(.9)}#abil button.live{animation:breathe .8s ease-in-out infinite}
 .abrow{margin-top:10px}.abh{margin:0 0 6px;font-size:11px;letter-spacing:1.5px;font-weight:800;color:var(--muted);text-transform:uppercase}.abrow>div{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .abb{background:rgba(18,21,42,.92);border:1.5px solid rgba(255,255,255,.12);border-radius:14px;padding:7px 4px;color:var(--ink);font:inherit;display:flex;flex-direction:column;align-items:center;gap:1px;cursor:pointer;min-width:0}
 .abb i{font-style:normal;font-size:20px}.abb b{font-size:12px}.abb em{font-style:normal;font-size:11px;color:var(--muted)}.abb span{font-size:12px;font-weight:800;color:#7f86c0}
 .abb.can{border-color:var(--ac)}.abb.can span{color:#5cffb0}.abb:disabled{opacity:.55}.abb.nope{animation:nope .3s}
+#abil{position:fixed;right:calc(max(18px,env(safe-area-inset-right)) + 13px);bottom:calc(max(26px,env(safe-area-inset-bottom)) + 92px);z-index:4;display:none;flex-direction:column-reverse;gap:12px}
+#abil button{position:relative;width:52px;height:52px;border-radius:50%;padding:0;cursor:pointer;touch-action:none;border:3px solid var(--ac);background:radial-gradient(circle at 50% 35%,#1d2246,#0c0f20 72%);box-shadow:0 6px 16px rgba(0,0,0,.45),0 0 18px color-mix(in srgb,var(--ac) 38%,transparent),inset 0 1px 0 rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;transition:transform .12s var(--ease)}
+#abil svg{width:28px;height:28px;fill:var(--ac);stroke:none;filter:drop-shadow(0 0 5px color-mix(in srgb,var(--ac) 70%,transparent))}
+#abil i{position:absolute;right:-5px;bottom:-5px;min-width:19px;height:19px;padding:0 4px;box-sizing:border-box;border-radius:10px;background:#0a0c1c;border:1.5px solid var(--ac);color:#fff;font:900 10.5px/16px system-ui;font-style:normal;text-align:center}
+#abil button:active{transform:scale(.88)}#abil button.live{animation:breathe .8s ease-in-out infinite}#abil button.live i{display:none}
+.abb svg{width:22px;height:22px;fill:var(--ac);filter:drop-shadow(0 0 4px color-mix(in srgb,var(--ac) 60%,transparent))}
 </style>
 </head>
 <body>
@@ -190,5 +192,5 @@ table.board{width:100%;border-collapse:collapse;font-size:14px;background:var(--
 <button id="hudbtn" aria-label="Pause">❚❚</button>
 <button id="dash" aria-label="Dash"><span>DASH</span></button>
 <div id="scr" class="screen"><div class="box" id="box"></div></div>
-<script src="hivestorm.1796827874.min.js"></script>
+<script src="hivestorm.1796829194.min.js"></script>
 </body></html>
