@@ -161,6 +161,23 @@ table.board{width:100%;border-collapse:collapse;font-size:14px;background:var(--
 .ad b{display:block;font-size:48px;color:#fff;margin-top:6px}
 .row{display:flex;gap:10px}.row>*{flex:1}
 .small{font-size:12px;color:var(--muted)}
+#wbar{position:fixed;left:max(8px,env(safe-area-inset-left));right:calc(max(18px,env(safe-area-inset-right)) + 86px);bottom:max(12px,env(safe-area-inset-bottom));z-index:4;display:none;gap:6px}
+#wbar button{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:0;padding:6px 3px 5px;border-radius:14px;border:1.5px solid rgba(255,255,255,.1);background:rgba(12,15,32,.82);color:var(--ink);font:inherit;cursor:pointer;touch-action:none;transition:transform .12s var(--ease)}
+#wbar i{font-style:normal;font-size:17px;line-height:1.1;color:var(--wc)}#wbar b{font-size:11.5px;white-space:nowrap}#wbar em{font-style:normal;font-size:10px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+#wbar s{text-decoration:none;font-size:11px;font-weight:900;color:#7f86c0;min-height:13px}
+#wbar button.can{border-color:var(--wc);box-shadow:0 0 14px color-mix(in srgb,var(--wc) 45%,transparent)}#wbar button.can s{color:#fff}
+#wbar.shop button.can{animation:breathe 1s ease-in-out infinite}#wbar button:disabled{opacity:.5}#wbar button:active{transform:scale(.94)}
+#wbar button.bought{animation:pop .35s}#wbar button.nope{animation:nope .3s}
+#wgo{position:fixed;left:50%;transform:translateX(-50%);top:50%;z-index:6;display:none;border:0;border-radius:16px;padding:13px 20px;font:800 14px system-ui;color:#04121a;background:linear-gradient(180deg,#7ff7ff,#16c6e0);box-shadow:0 8px 28px rgba(60,240,255,.4);white-space:nowrap;cursor:pointer}
+#wgo b{font-weight:900}
+#abil{position:fixed;right:calc(max(18px,env(safe-area-inset-right)) + 11px);bottom:calc(max(26px,env(safe-area-inset-bottom)) + 90px);z-index:4;display:none;flex-direction:column;gap:9px}
+#abil button{position:relative;width:56px;height:56px;border-radius:50%;border:2px solid var(--ac);background:rgba(12,15,32,.85);cursor:pointer;padding:0;touch-action:none;box-shadow:0 0 14px color-mix(in srgb,var(--ac) 35%,transparent)}
+#abil span{font-size:24px;line-height:52px}#abil i{position:absolute;right:-4px;top:-4px;min-width:20px;height:20px;border-radius:10px;background:var(--ac);color:#0a0c1c;font:900 11px/20px system-ui;font-style:normal}
+#abil button:disabled{opacity:.35;box-shadow:none}#abil button:active{transform:scale(.9)}#abil button.live{animation:breathe .8s ease-in-out infinite}
+.abrow{margin-top:10px}.abh{margin:0 0 6px;font-size:11px;letter-spacing:1.5px;font-weight:800;color:var(--muted);text-transform:uppercase}.abrow>div{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.abb{background:rgba(18,21,42,.92);border:1.5px solid rgba(255,255,255,.12);border-radius:14px;padding:7px 4px;color:var(--ink);font:inherit;display:flex;flex-direction:column;align-items:center;gap:1px;cursor:pointer;min-width:0}
+.abb i{font-style:normal;font-size:20px}.abb b{font-size:12px}.abb em{font-style:normal;font-size:11px;color:var(--muted)}.abb span{font-size:12px;font-weight:800;color:#7f86c0}
+.abb.can{border-color:var(--ac)}.abb.can span{color:#5cffb0}.abb:disabled{opacity:.55}.abb.nope{animation:nope .3s}
 </style>
 </head>
 <body>
@@ -168,5 +185,5 @@ table.board{width:100%;border-collapse:collapse;font-size:14px;background:var(--
 <button id="hudbtn" aria-label="Pause">❚❚</button>
 <button id="dash" aria-label="Dash"><span>DASH</span></button>
 <div id="scr" class="screen"><div class="box" id="box"></div></div>
-<script src="hivestorm.1796826437.min.js"></script>
+<script src="hivestorm.1796827144.min.js"></script>
 </body></html>
