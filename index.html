@@ -166,10 +166,15 @@ table.board{width:100%;border-collapse:collapse;font-size:14px;background:var(--
 #wbar i{font-style:normal;font-size:17px;line-height:1.1;color:var(--wc)}#wbar b{font-size:11.5px;white-space:nowrap}#wbar em{font-style:normal;font-size:10px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
 #wbar s{text-decoration:none;font-size:11px;font-weight:900;color:#7f86c0;min-height:13px}
 #wbar button.can{border-color:var(--wc);box-shadow:0 0 14px color-mix(in srgb,var(--wc) 45%,transparent)}#wbar button.can s{color:#fff}
-#wbar.shop button.can{animation:breathe 1s ease-in-out infinite}#wbar button:disabled{opacity:.5}#wbar button:active{transform:scale(.94)}
-#wbar button.bought{animation:pop .35s}#wbar button.nope{animation:nope .3s}
-#wgo{position:fixed;left:50%;transform:translateX(-50%);top:50%;z-index:6;display:none;border:0;border-radius:16px;padding:13px 20px;font:800 14px system-ui;color:#04121a;background:linear-gradient(180deg,#7ff7ff,#16c6e0);box-shadow:0 8px 28px rgba(60,240,255,.4);white-space:nowrap;cursor:pointer}
-#wgo b{font-weight:900}
+#wbar{transition:bottom .3s var(--ease)}#wbar button{transition:transform .12s var(--ease),padding .3s var(--ease)}
+#wbar u{display:none;gap:3px;margin:3px 0 2px;text-decoration:none}#wbar var{display:block;width:7px;height:4px;border-radius:2px;background:rgba(255,255,255,.15)}#wbar var.on{background:var(--wc)}
+#wbar.big{bottom:calc(max(12px,env(safe-area-inset-bottom)) + 14px)}#wbar.big button{padding:14px 4px 11px;border-width:2px;background:rgba(14,17,38,.95)}
+#wbar.big i{font-size:30px}#wbar.big b{font-size:13px}#wbar.big u{display:flex}#wbar.big em{font-size:11.5px;color:#c9c6ff}#wbar.big s{font-size:14px;margin-top:3px}
+#wbar.big button.can{animation:breathe 1s ease-in-out infinite;box-shadow:0 0 22px color-mix(in srgb,var(--wc) 60%,transparent)}
+#wbar button.bought{animation:flipin .42s var(--ease)}@keyframes flipin{0%{transform:rotateY(0) scale(1)}45%{transform:rotateY(90deg) scale(1.08)}100%{transform:rotateY(0) scale(1)}}#wbar button:disabled{opacity:.5}#wbar button:active{transform:scale(.94)}
+#wbar button.nope{animation:nope .3s}
+#wgo{position:fixed;left:0;right:0;margin:0 auto;width:max-content;top:calc(64% + 46px);z-index:6;display:none;border:1.5px solid rgba(92,255,176,.6);border-radius:22px;padding:9px 18px;font:800 13px system-ui;color:#e8fff4;background:rgba(10,12,28,.85);white-space:nowrap;cursor:pointer;animation:rise .3s var(--ease) both}
+#wgo b{color:#5cffb0}#wgo span{color:#7fd1ff;font-weight:900;margin-left:4px}#wgo:active{transform:scale(.95)}
 #abil{position:fixed;right:calc(max(18px,env(safe-area-inset-right)) + 11px);bottom:calc(max(26px,env(safe-area-inset-bottom)) + 90px);z-index:4;display:none;flex-direction:column;gap:9px}
 #abil button{position:relative;width:56px;height:56px;border-radius:50%;border:2px solid var(--ac);background:rgba(12,15,32,.85);cursor:pointer;padding:0;touch-action:none;box-shadow:0 0 14px color-mix(in srgb,var(--ac) 35%,transparent)}
 #abil span{font-size:24px;line-height:52px}#abil i{position:absolute;right:-4px;top:-4px;min-width:20px;height:20px;border-radius:10px;background:var(--ac);color:#0a0c1c;font:900 11px/20px system-ui;font-style:normal}
@@ -185,5 +190,5 @@ table.board{width:100%;border-collapse:collapse;font-size:14px;background:var(--
 <button id="hudbtn" aria-label="Pause">❚❚</button>
 <button id="dash" aria-label="Dash"><span>DASH</span></button>
 <div id="scr" class="screen"><div class="box" id="box"></div></div>
-<script src="hivestorm.1796827144.min.js"></script>
+<script src="hivestorm.1796827874.min.js"></script>
 </body></html>
