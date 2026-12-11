@@ -191,6 +191,14 @@ table.board{width:100%;border-collapse:collapse;font-size:14px;background:var(--
 .abb{flex-direction:row;flex-wrap:wrap;justify-content:center;gap:0 5px;padding:6px 4px;border-radius:12px}.abb i svg{width:17px;height:17px}.abb b{font-size:11.5px;line-height:18px}.abb span em{font-style:normal;color:var(--muted);font-weight:700}.abb span{flex-basis:100%;font-size:11px}
 .gain{font-size:30px;margin:2px 0}.notes p{font-size:11.5px}
 #menu{padding:10px;font-size:14px;background:none;color:var(--muted)}
+/* calm title: one row of four small tiles, settings behind a gear */
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:4px}
+.tile{position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;padding:11px 2px 9px;border-radius:14px;border:1.5px solid color-mix(in srgb,var(--tc) 30%,transparent);background:rgba(12,15,32,.8);color:var(--ink);font:inherit;cursor:pointer;min-width:0;transition:transform .12s var(--ease)}
+.tile i svg{width:24px;height:24px;display:block;fill:var(--tc);stroke:var(--tc)}.tile b{font-size:11.5px;font-weight:800;color:#c9c6ff}.tile:active{transform:scale(.94)}
+.tile .dot{position:absolute;top:6px;right:8px;margin:0}
+#gear{position:fixed;top:max(12px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));z-index:6;width:42px;height:42px;border-radius:12px;border:1px solid #2a3060;background:rgba(18,21,42,.75);display:none;align-items:center;justify-content:center;cursor:pointer;padding:0}
+#gear svg{width:22px;height:22px;fill:#8d93c4}
+.setlist{display:flex;flex-direction:column;gap:8px;margin:12px 0}.setlist .mini{font-size:15px;padding:13px;border-radius:14px;text-align:left}
 </style>
 </head>
 <body>
@@ -198,6 +206,7 @@ table.board{width:100%;border-collapse:collapse;font-size:14px;background:var(--
 <button id="hudbtn" aria-label="Pause">❚❚</button>
 <button id="dash" aria-label="Dash"><span>DASH</span></button>
 <div id="scr" class="screen"><div class="box" id="box"></div></div>
-<script src="enemies2.js?v=dev69"></script>
-<script src="hivestorm.1796994211.min.js"></script>
+<script src="enemies2.js?v=dev70"></script>
+<script src="title2.js?v=dev70"></script>
+<script src="hivestorm.1796994455.min.js"></script>
 </body></html>
