@@ -224,6 +224,18 @@ body:not(.padL) #wbar.big button:first-child b,body:not(.padL) #wbar.big button:
 .uphint{display:none;margin:-2px 0 8px;text-align:center;font-size:11px;color:var(--muted)}
 .full .uphint{display:block}.upb em strong{color:#fff;font-weight:900}
 .abb small{font-size:10px;color:var(--muted);line-height:1.15;margin-bottom:1px}
+
+/* pick 1 of 2 weapon steps (choices.js): a small panel above the weapon squares, on their side */
+#wpick{position:fixed;z-index:7;display:none;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 100px);left:max(10px,env(safe-area-inset-left));width:min(300px,calc(100vw - 20px));background:rgba(10,12,28,.94);border:1.5px solid color-mix(in srgb,var(--wc) 55%,transparent);border-radius:16px;padding:8px;box-shadow:0 8px 30px rgba(0,0,0,.5);box-sizing:border-box;animation:capin .18s ease both}
+body.padL #wpick{left:auto;right:max(10px,env(safe-area-inset-right))}
+#wpick.on{display:block}
+#wpick p{margin:0 0 6px;text-align:center;font:900 10px var(--font);letter-spacing:.8px;color:var(--wc)}
+#wpick>div{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#wpick button{display:flex;flex-direction:column;align-items:center;gap:3px;padding:9px 6px;border-radius:12px;border:1.5px solid rgba(255,255,255,.14);background:rgba(24,28,54,.95);color:var(--ink);font:inherit;cursor:pointer;touch-action:none;text-align:center}
+#wpick button:active{transform:scale(.95);border-color:var(--wc)}
+#wpick b{font:900 13px var(--font);color:#fff}
+#wpick small{font:700 10.5px/1.25 var(--font);color:#c9cdf0}#wpick small b{font-size:10.5px;color:var(--wc)}
+#wpick em{font:800 9.5px/1.2 var(--font);font-style:normal;color:#5cffb0}
 </style>
 </head>
 <body>
@@ -231,5 +243,5 @@ body:not(.padL) #wbar.big button:first-child b,body:not(.padL) #wbar.big button:
 <button id="hudbtn" aria-label="Pause">❚❚</button>
 <button id="dash" aria-label="Dash"><span>DASH</span></button>
 <div id="scr" class="screen"><div class="box" id="box"></div></div>
-<script src="hivestorm.1797428014.min.js"></script>
+<script src="hivestorm.1797500793.min.js"></script>
 </body></html>
