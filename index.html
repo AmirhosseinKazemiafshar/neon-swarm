@@ -236,6 +236,15 @@ body.padL #wpick{left:auto;right:max(10px,env(safe-area-inset-right))}
 #wpick b{font:900 13px var(--font);color:#fff}
 #wpick small{font:700 10.5px/1.25 var(--font);color:#c9cdf0}#wpick small b{font-size:10.5px;color:var(--wc)}
 #wpick em{font:800 9.5px/1.2 var(--font);font-style:normal;color:#5cffb0}
+
+/* mid-fight buying (2026-12-19): the weapon squares are a column above DASH on the button side, so the free thumb buys
+   while the other one keeps steering; no captions (the choice panel tells you everything) */
+#wbar{flex-direction:column-reverse;left:auto;right:max(10px,env(safe-area-inset-right));bottom:calc(max(26px,env(safe-area-inset-bottom)) + 158px)}
+body.padL #wbar{right:auto;left:max(10px,env(safe-area-inset-left))}
+#wbar.big b,#wbar.big em{display:none!important}
+#wpick{bottom:calc(max(26px,env(safe-area-inset-bottom)) + 158px);left:auto;right:78px;width:min(280px,calc(100vw - 96px))}
+body.padL #wpick{right:auto;left:78px}
+body.slowmo #c,body.slowmo canvas{filter:saturate(.45) brightness(.8);transition:filter .15s}
 </style>
 </head>
 <body>
@@ -243,5 +252,5 @@ body.padL #wpick{left:auto;right:max(10px,env(safe-area-inset-right))}
 <button id="hudbtn" aria-label="Pause">❚❚</button>
 <button id="dash" aria-label="Dash"><span>DASH</span></button>
 <div id="scr" class="screen"><div class="box" id="box"></div></div>
-<script src="hivestorm.1797500793.min.js"></script>
+<script src="hivestorm.1797675585.min.js"></script>
 </body></html>
