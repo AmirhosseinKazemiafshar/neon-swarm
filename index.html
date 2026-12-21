@@ -245,6 +245,19 @@ body:not(.padL) #wbar.big button:first-child b,body:not(.padL) #wbar.big button:
 .sopt.can{border-color:color-mix(in srgb,var(--wc) 70%,transparent)}.sopt.can span{color:#fff}
 .sopt:disabled{opacity:.5}.sopt:active{transform:scale(.96)}.sopt.nope{animation:nope .3s}
 .smax{grid-column:1/-1;margin:4px 0;text-align:center;font:800 11px var(--font);color:#8d93c4}
+
+/* Overdrive layer (surge.js): core picker on the title, run recap, ★ PICK in the shop — from the ChatGPT "Overdrive" build */
+.reactors{margin:2px 0 0;flex:none}
+.rLabel{font:800 10px system-ui;letter-spacing:2px;color:#b4b9dc;margin-bottom:8px}
+.rRow{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.rRow button{display:grid;justify-items:center;gap:4px;padding:9px 0;color:#d9ddf9;border:1px solid #393c5a;border-radius:13px;background:#151730;font:750 13px system-ui;cursor:pointer}
+.rRow svg{width:23px;height:23px;fill:none;stroke:var(--accent);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.rRow button[aria-pressed=true]{color:var(--accent);border-color:var(--accent);background:color-mix(in srgb,var(--accent) 14%,#101228);box-shadow:inset 0 -3px var(--accent)}
+.rDesc,.runRecap{font:700 12px/1.4 system-ui;color:var(--tint,#8deaff);margin:8px 0 2px}
+.sopt.can.pick{border-color:#ffe478;background:#302933}
+/* fix: only the price line gets the label (the gem icon inside it is a span too, so the label showed twice) */
+.sopt.pick>span:before{content:'★ PICK  ·  ';color:#ffe478}
+@media(max-height:690px){.box:has(.reactors){gap:6px}.rRow button{padding:6px 0}.rRow svg{height:18px}.rLabel{margin:0 0 4px}}
 </style>
 </head>
 <body>
@@ -252,5 +265,5 @@ body:not(.padL) #wbar.big button:first-child b,body:not(.padL) #wbar.big button:
 <button id="hudbtn" aria-label="Pause">❚❚</button>
 <button id="dash" aria-label="Dash"><span>DASH</span></button>
 <div id="scr" class="screen"><div class="box" id="box"></div></div>
-<script src="hivestorm.1797765161.min.js"></script>
+<script src="hivestorm.1797863530.min.js"></script>
 </body></html>
